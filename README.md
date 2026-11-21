@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/V-vumika/LeetCode-Progress/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/V-vumika/LeetCode-Progress/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/V-vumika/LeetCode-Progress/tree/master/0101-symmetric-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/V-vumika/LeetCode-Progress/tree/master/0144-binary-tree-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/V-vumika/LeetCode-Progress/tree/master/1020-number-of-enclaves) |
 | [3310-remove-methods-from-project](https://github.com/V-vumika/LeetCode-Progress/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/V-vumika/LeetCode-Progress/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/V-vumika/LeetCode-Progress/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/V-vumika/LeetCode-Progress/tree/master/0143-reorder-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/V-vumika/LeetCode-Progress/tree/master/0144-binary-tree-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/V-vumika/LeetCode-Progress/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/V-vumika/LeetCode-Progress/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
@@ -463,12 +465,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/V-vumika/LeetCode-Progress/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/V-vumika/LeetCode-Progress/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/V-vumika/LeetCode-Progress/tree/master/0101-symmetric-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/V-vumika/LeetCode-Progress/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/V-vumika/LeetCode-Progress/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/V-vumika/LeetCode-Progress/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/V-vumika/LeetCode-Progress/tree/master/0101-symmetric-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/V-vumika/LeetCode-Progress/tree/master/0144-binary-tree-preorder-traversal) |
 ## Monotonic Stack
 |  |
 | ------- |
