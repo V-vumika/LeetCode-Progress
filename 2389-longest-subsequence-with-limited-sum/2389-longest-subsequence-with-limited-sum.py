@@ -1,23 +1,18 @@
-from typing import List
-
-
 class Solution:
-
-  def answerQueries(self, nums: List[int], queries: List[int]) -> List[int]:
-    nums.sort()
-    ans = []
-
-    for q in queries:
-      current_sum = 0
-      count = 0
-
-      for num in nums:
-        if current_sum + num <= q:
-          current_sum += num
-          count += 1
-        else:
-          break
-
-      ans.append(count)
-
-    return ans
+    def answerQueries(self, nums: list[int], queries: list[int]) -> list[int]:
+        nums.sort()
+        for i in range(1, len(nums)):
+            nums[i] += nums[i - 1]
+        result = []
+        for q in queries:
+            start, end = 0, len(nums) - 1
+            totalEle = -1
+            while start <= end:
+                mid = start + (end - start) // 2
+                if nums[mid] <= q:
+                    totalEle = mid
+                    start = mid + 1
+                else:
+                    end = mid - 1
+            result.append(totalEle + 1 if totalEle != -1 else 0)
+        return result
