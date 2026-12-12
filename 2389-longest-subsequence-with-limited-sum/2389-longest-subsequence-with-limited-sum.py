@@ -1,19 +1,23 @@
+from typing import List
+
+
 class Solution:
-    def answerQueries(self, nums: List[int], queries: List[int]) -> List[int]:
-        nums.sort()
 
-        prefix = []
-        total = 0
+  def answerQueries(self, nums: List[int], queries: List[int]) -> List[int]:
+    nums.sort()
+    ans = []
 
-        for num in nums:
-            total += num
-            prefix.append(total)
+    for q in queries:
+      current_sum = 0
+      count = 0
 
-        from bisect import bisect_right
+      for num in nums:
+        if current_sum + num <= q:
+          current_sum += num
+          count += 1
+        else:
+          break
 
-        ans = []
+      ans.append(count)
 
-        for q in queries:
-            count = bisect_right(prefix, q)
-            ans.append(count)
-        return ans
+    return ans
